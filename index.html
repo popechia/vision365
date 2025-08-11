@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visión 365 - Invierte sin Estrés</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom Styles -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .hero-gradient {
+            background: linear-gradient(180deg, rgba(20, 23, 43, 0.9) 0%, rgba(20, 23, 43, 0.7) 100%);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- ========== HEADER ========== -->
+    <header class="bg-white/80 backdrop-blur-md fixed top-0 left-0 right-0 z-50 shadow-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-gray-900">
+                Visión<span class="text-indigo-600">365</span>
+            </a>
+            <nav class="hidden md:flex items-center space-x-8">
+                <a href="#problema" class="text-gray-600 hover:text-indigo-600 transition-colors">El Problema</a>
+                <a href="#solucion" class="text-gray-600 hover:text-indigo-600 transition-colors">La Solución</a>
+                <a href="#testimonios" class="text-gray-600 hover:text-indigo-600 transition-colors">Testimonios</a>
+            </nav>
+            <a href="#contacto" class="hidden md:inline-block bg-indigo-600 text-white font-semibold px-5 py-2 rounded-lg hover:bg-indigo-700 transition-transform transform hover:scale-105">
+                Únete a la lista
+            </a>
+            <button id="mobile-menu-button" class="md:hidden text-gray-800">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4 space-y-2">
+            <a href="#problema" class="block text-gray-600 hover:text-indigo-600">El Problema</a>
+            <a href="#solucion" class="block text-gray-600 hover:text-indigo-600">La Solución</a>
+            <a href="#testimonios" class="block text-gray-600 hover:text-indigo-600">Testimonios</a>
+            <a href="#contacto" class="block bg-indigo-600 text-white text-center font-semibold mt-4 px-5 py-2 rounded-lg hover:bg-indigo-700">
+                Únete a la lista
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <!-- ========== HERO SECTION ========== -->
+        <section class="relative h-[80vh] min-h-[500px] flex items-center justify-center text-white text-center" style="background-image: url('https://www.rededuca.net/sites/default/files/2024-10/educacion-financiera-en-el-aula.png'); background-size: cover; background-position: center;">
+            <div class="absolute inset-0 hero-gradient"></div>
+            <div class="relative z-10 px-6">
+                <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4">
+                    Invierte sin estrés. Crece sin ruido.
+                </h1>
+                <p class="text-lg md:text-xl max-w-3xl mx-auto text-gray-200 mb-8">
+                    Deja de obsesionarte con los gráficos diarios. Te damos la claridad que necesitas para construir tu futuro, una vez al año.
+                </p>
+                <a href="#contacto" class="bg-white text-indigo-600 font-bold px-8 py-4 rounded-lg text-lg hover:bg-gray-100 transition-transform transform hover:scale-105">
+                    Quiero mi invitación
+                </a>
+            </div>
+        </section>
+
+        <!-- ========== PROBLEM SECTION ========== -->
+        <section id="problema" class="py-20 bg-white">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">¿Te suena familiar?</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto mb-12">La inversión no debería ser una fuente de ansiedad. Identificamos los obstáculos que te impiden empezar.</p>
+                <div class="grid md:grid-cols-3 gap-12">
+                    <!-- Card 1 -->
+                    <div class="p-8 border border-gray-200 rounded-lg">
+                        <div class="bg-red-100 text-red-600 rounded-full h-16 w-16 flex items-center justify-center mx-auto mb-6">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Parálisis por Análisis</h3>
+                        <p class="text-gray-600">Demasiada información, jerga confusa y el miedo a equivocarte te mantienen paralizado.</p>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="p-8 border border-gray-200 rounded-lg">
+                        <div class="bg-yellow-100 text-yellow-600 rounded-full h-16 w-16 flex items-center justify-center mx-auto mb-6">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 3.055A9.001 9.001 0 1020.945 13H11V3.055z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.488 9H15V3.512A9.025 9.025 0 0120.488 9z" /></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Ansiedad del Mercado</h3>
+                        <p class="text-gray-600">Las subidas y bajadas diarias te generan estrés y te hacen dudar de tu estrategia constantemente.</p>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="p-8 border border-gray-200 rounded-lg">
+                        <div class="bg-blue-100 text-blue-600 rounded-full h-16 w-16 flex items-center justify-center mx-auto mb-6">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Falta de Tiempo y Confianza</h3>
+                        <p class="text-gray-600">No tienes tiempo para ser un experto y desconfías de las soluciones financieras tradicionales y opacas.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== SOLUTION SECTION ========== -->
+        <section id="solucion" class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4">Presentamos Visión 365</h2>
+                    <p class="text-gray-600 max-w-2xl mx-auto">La primera plataforma diseñada para tu tranquilidad. Reemplazamos el ruido diario por claridad anual.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-lg flex flex-col md:flex-row items-center gap-12">
+                    <!-- Mockup del Informe -->
+                    <div class="w-full md:w-1/2 bg-gray-100 p-6 rounded-lg border">
+                        <div class="mb-4">
+                            <h4 class="font-bold text-lg">Tu Informe Anual</h4>
+                            <p class="text-sm text-gray-500">Resumen de 2024</p>
+                        </div>
+                        <div class="space-y-4">
+                            <div class="bg-green-100 text-green-800 p-3 rounded-md">
+                                <p class="font-semibold">Patrimonio Total: <span class="float-right">+8.4%</span></p>
+                            </div>
+                            <div class="bg-white p-3 rounded-md border">
+                                <p class="font-semibold text-gray-700">Aportaciones: <span class="float-right text-gray-900">1,200 €</span></p>
+                            </div>
+                            <div class="mt-4">
+                                <p class="font-semibold mb-2">Crecimiento a largo plazo:</p>
+                                <div class="w-full bg-gray-200 rounded-full h-2.5">
+                                    <div class="bg-indigo-600 h-2.5 rounded-full" style="width: 75%"></div>
+                                </div>
+                            </div>
+                            <div class="bg-blue-50 text-blue-800 p-4 rounded-md mt-4 text-center">
+                                <p class="font-semibold">¡Felicidades por tu constancia! Estás un 15% más cerca de tu objetivo.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Puntos Clave -->
+                    <div class="w-full md:w-1/2 space-y-8">
+                        <div>
+                            <h3 class="text-xl font-semibold mb-2">Un único informe al año</h3>
+                            <p class="text-gray-600">Recibe un resumen visual y fácil de entender. Sin datos abrumadores, solo la información que realmente importa para tus metas.</p>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold mb-2">Contexto, no caos</h3>
+                            <p class="text-gray-600">Te ayudamos a entender que la volatilidad es normal. Nuestra comunicación está diseñada para reforzar tu confianza, no para generar pánico.</p>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold mb-2">Foco en el largo plazo</h3>
+                            <p class="text-gray-600">Celebramos tu disciplina y te mostramos cómo cada aportación te acerca a tus sueños, fomentando un comportamiento financiero saludable.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== TESTIMONIALS SECTION ========== -->
+        <section id="testimonios" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4">Creado para personas como tú</h2>
+                    <p class="text-gray-600 max-w-2xl mx-auto">La tranquilidad de saber que estás tomando la decisión correcta, validada por otros.</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-gray-50 p-8 rounded-lg">
+                        <p class="text-gray-700 mb-4">"Por fin dejé de sobreanalizar cada noticia. El informe anual me da la confianza que necesitaba para mantenerme invertido a largo plazo."</p>
+                        <p class="font-semibold">- Javier G. (El Planificador Cauteloso)</p>
+                    </div>
+                    <div class="bg-gray-50 p-8 rounded-lg">
+                        <p class="text-gray-700 mb-4">"Es la solución perfecta de 'configurar y olvidar'. Recibo mi informe, veo que todo va bien y sigo con mi vida. Imprescindible."</p>
+                        <p class="font-semibold">- Laura N. (La Delegadora Ocupada)</p>
+                    </div>
+                    <div class="bg-gray-50 p-8 rounded-lg">
+                        <p class="text-gray-700 mb-4">"Invertir me daba pánico. Visión 365 lo hizo tan simple y tranquilo que por fin me atreví a empezar. ¡Y sin sentirme abrumada!"</p>
+                        <p class="font-semibold">- Sofía P. (La Novata Entusiasta)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== CONTACT FORM / CTA ========== -->
+        <section id="contacto" class="py-20 bg-indigo-700 text-white">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">¿Listo para invertir con tranquilidad?</h2>
+                <p class="text-indigo-200 max-w-2xl mx-auto mb-8">Déjanos tu email y sé el primero en saber cuándo lanzamos. Recibirás un prototipo de nuestro informe "Visión 365" para que veas la diferencia.</p>
+                
+                <form action="mailto:prueba@vision365.com" method="post" enctype="text/plain" class="max-w-xl mx-auto">
+                    <div class="flex flex-col md:flex-row gap-4">
+                        <input type="text" name="nombre" placeholder="Tu nombre" required class="w-full px-5 py-3 rounded-lg text-gray-800 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-white">
+                        <input type="email" name="email" placeholder="Tu email" required class="w-full px-5 py-3 rounded-lg text-gray-800 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-white">
+                        <button type="submit" class="w-full md:w-auto bg-white text-indigo-600 font-bold px-8 py-3 rounded-lg hover:bg-gray-100 transition-transform transform hover:scale-105">
+                            Apúntame
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="bg-gray-900 text-white">
+        <div class="container mx-auto px-6 py-8 text-center">
+            <p>&copy; 2024 Visión 365. Todos los derechos reservados.</p>
+            <div class="mt-4">
+                <a href="#" class="text-gray-400 hover:text-white mx-2">Términos y Condiciones</a>
+                <span class="text-gray-500">|</span>
+                <a href="#" class="text-gray-400 hover:text-white mx-2">Política de Privacidad</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Simple JS for Mobile Menu -->
+    <script>
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
